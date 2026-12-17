@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this computation or its data, please cite it as below."
+title: "Exhaustive search for a^k+b^k+c^k = d^k+e^k, k = 2 and 4"
+abstract: >-
+  Exhaustive search for all primitive solutions in positive integers of a^2+b^2+c^2 = d^2+e^2 and
+  a^4+b^4+c^4 = d^4+e^4 with d != e, by the largest term, with a quadratic and an independent sub-quadratic engine,
+  their campaign records to 10^7 (exactly four primitive solutions), the sub-quadratic campaign records to 10^8
+  (exactly six primitive solutions, five on the two families, one on neither, one engine only) and the scripts to
+  reproduce and check them.
+authors:
+  - family-names: "Veselovac"
+    given-names: "Matej"
+version: "1.1.0"
+date-released: "2026-12-17"
+license: MIT
+keywords:
+  - "equal sums of like powers"
+  - "Diophantine equations"
+  - "exhaustive search"
+  - "elliptic curves"
+references:
+  - type: article
+    authors:
+      - family-names: "Balakrishnan"
+        given-names: "Jennifer"
+      - family-names: "Najman"
+        given-names: "Filip"
+      - family-names: "Shnidman"
+        given-names: "Ari"
+      - family-names: "Sutherland"
+        given-names: "Andrew"
+    title: "Rational torsion on simple genus two Jacobians"
+    year: 2026
+    url: "https://arxiv.org/abs/2608.28543"
+  - type: article
+    authors:
+      - family-names: "Choudhry"
+        given-names: "Ajai"
+    title: "Equal sums of like powers with minimum number of terms"
+    journal: "Integers"
+    volume: 16
+    start: "A77"
+    year: 2016
+    url: "https://arxiv.org/abs/1602.08698"

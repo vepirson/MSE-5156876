@@ -1,0 +1,6 @@
+plan units 15, unit_ok 15, missing 0, extra 0, complete True
+reference pair total from 200 v3 windows: 20578299204
+sum of emitted over units: 20578299204, expected 20578299204, equal True
+run HIT lines 47572 (47572 distinct), reference HIT lines 47572 (47572 distinct), missing 0, extra 0
+
+RESULT: PASS. All 15 units ok and complete, the pair total 20578299204 equals the reference, and the 47572 HIT lines equal the reference set exactly.

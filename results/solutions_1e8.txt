@@ -1,0 +1,22 @@
+# Primitive solutions of a^2+b^2+c^2 = d^2+e^2 and a^4+b^4+c^4 = d^4+e^4 in positive integers with d != e,
+# sorted a <= b <= c and d <= e. Columns: a b c d e family point.
+# Family I: the hyperplane a - b = d - e (in some signed arrangement), elliptic curve y^2 = x^3 - 21x - 20 (conductor
+#   288, Cremona 288b1, LMFDB 288.b3), points P, 2P, 3P as labelled in the question's table.
+# Family II: the quadrics q1 = q2 = 0 (free of c), elliptic curve y^2 = x(x - 44)(x + 81) (conductor 1320, Cremona
+#   1320n2, LMFDB 1320.m2), points nQ = R0 + nG with G = (-6, 150) and the fixed base point R0 = (-99/4, 2475/8)
+#   (R0 is a point of the curve, not the identity of the group law).
+# Family "-": checked to lie on neither family (not on the hyperplane, not on q1 = q2 = 0, in any signed
+#   arrangement), point "-".
+# Check every line: python3 scripts/verify_solutions.py results/solutions_1e8.txt
+#
+# Every primitive solution with largest term c <= 10^8 (exhaustive, one engine, the sub-quadratic one):
+120 143 266 218 241 I P
+143 408 1015 437 1013 II Q
+16660 21456 78793 27593 78644 II 2Q
+865007 2441880 5940794 2620682 5927569 I 2P
+3543481 8870719 20879880 9702389 20810549 II 3Q
+11240255 16599123 42058128 20684113 41748387 - -
+#
+# Further members of the two families, above 10^8 (not part of the exhaustive statement):
+12396001248 19046519063 78520034600 22941576937 78457062248 II 4Q
+2520748964449 9217886998320 16503046621778 9713749592978 16410887626849 I 3P

@@ -1,0 +1,14 @@
+R1 plan: N=100000000 K0=630957344 T=3981, 12 side-1 windows tile [1, 100000000], 32 side-2 t ranges tile [2, 3981]
+R2 journal: 44 of 44 units ok, complete, one engine source sha256 21a328010658d5ee..., 2 start(s), 0 unit_fail record(s)
+R3 DONE lines name their units, sum of emitted pairs over all units = 434199374569
+R4, R5 hits files consistent with the journal, 475752 distinct solutions, all exact
+primitive solutions with largest term c <= 100000000: 6, and the 475752 solutions found are exactly their multiples k S with k c(S) <= 100000000:
+  (120, 143, 266) ; (218, 241)   multiples found (counted): 375939, expected floor(N / c) = 375939
+  (143, 408, 1015) ; (437, 1013)   multiples found (counted): 98522, expected floor(N / c) = 98522
+  (16660, 21456, 78793) ; (27593, 78644)   multiples found (counted): 1269, expected floor(N / c) = 1269
+  (865007, 2441880, 5940794) ; (2620682, 5927569)   multiples found (counted): 16, expected floor(N / c) = 16
+  (3543481, 8870719, 20879880) ; (9702389, 20810549)   multiples found (counted): 4, expected floor(N / c) = 4
+  (11240255, 16599123, 42058128) ; (20684113, 41748387)   multiples found (counted): 2, expected floor(N / c) = 2
+the primitive solutions equal the 6 listed in results/solutions_1e8.txt with c <= 100000000
+
+RESULT: PASS. Every c <= 100000000 is covered, every HIT is exact, the solutions are exactly the multiples of 6 primitive solutions.

@@ -1,0 +1,5 @@
+# engine subqbuild argv 25000001 37500000 630957344 24 count /root/subqbuild/run_1e8/unused 0 1 0 0 none
+# source subqbuild_engine.cpp sha256 21a328010658d5ee6af6bb3c15dc70502ac46c4a7d8bf8d97cd76542b0f09d04
+HIT 4325035 12209400 29703970 13103410 29637845
+HIT 5190042 14651280 35644764 15724092 35565414
+# DONE subqbuild clo=25000001 chi=37500000 K0=630957344 T=1492 sides=1 tlo=2 thi=1492 threads=24 arm=none pairs_side1=36463029961 pairs_side2=0 emitted=36463029961 distinct=na hits=2 pairhash=5141159841798667756 elapsed=18758.0
